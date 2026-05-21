@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marisa Jasper | Design de Interiores Surrealista</title>
+  <meta name="description" content="Um website conceitual e surrealista de design de interiores. Espaços oníricos, caleidoscópios interativos e experiências visuais desenvolvidas para Marisa Jasper.">
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Custom Mouse Effects -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+  <canvas id="mouse-canvas"></canvas>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="logo">MARISA JASPER</div>
+    <nav>
+      <ul>
+        <li><a href="#hero" class="nav-link active">Início</a></li>
+        <li><a href="#concept" class="nav-link">Conceito</a></li>
+        <li><a href="#gallery" class="nav-link">Galeria</a></li>
+        <li><a href="#kaleidoscope" class="nav-link">Caleidoscópio</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="hero-geometric-bg"></div>
+      <div class="hero-content">
+        <span class="section-subtitle">A ARTE DO ESPAÇO ONÍRICO</span>
+        <h1 class="section-title">Design que dobra a realidade e redefine o cotidiano.</h1>
+        <p class="hero-description">
+          Onde a arquitetura encontra o subconsciente. Criamos ambientes que desafiam a física e transcendem a lógica tradicional de interiores. Uma jornada visual pelo design surrealista.
+        </p>
+        <a href="#kaleidoscope" class="btn">Explorar o Caos</a>
+      </div>
+    </section>
+
+    <!-- Concept Section -->
+    <section id="concept">
+      <div class="concept-grid">
+        <div class="glass-panel">
+          <span class="section-subtitle">FILOSOFIA</span>
+          <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 1.5rem;">Arquitetura da Mente</h2>
+          <div class="concept-text">
+            <p>Acreditamos que um ambiente não deve apenas abrigar corpos, mas libertar mentes. O design de interiores surrealista explora a justaposição de materiais impossíveis, geometrias desafiadoras e perspectivas fluidas.</p>
+            <div class="concept-highlight">
+              "Um quarto não é apenas quatro paredes. É um portal para infinitas dimensões de luz e textura."
+            </div>
+            <p>Usando elementos flutuantes, transparências reflexivas e iluminação cenográfica, desenhamos experiências espaciais únicas que evocam sonhos e estimulam a criatividade.</p>
+          </div>
+        </div>
+        <div class="concept-visual">
+          <div class="floating-sphere"></div>
+          <img src="assets/gallery_1.png" alt="Living room surreal concept" id="concept-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+      <span class="section-subtitle">EXPOSIÇÃO</span>
+      <h2 class="section-title">Portais Dimensionais</h2>
+      <div class="gallery-intro">
+        <p style="color: var(--text-secondary); max-width: 600px;">Uma coleção de projetos experimentais onde luz, física e design colidem para formar realidades alternativas habitáveis.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item">
+          <img class="gallery-image" src="assets/gallery_1.png" alt="Sala de Estar Fluida">
+          <div class="gallery-info">
+            <span class="gallery-tag">Conceito 01</span>
+            <h3 class="gallery-name">Living Fluido</h3>
+            <p class="gallery-desc">Sofás de nuvens suspensas sobre um mar de ouro líquido e céu nebuloso.</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item">
+          <img class="gallery-image" src="assets/gallery_2.png" alt="Quarto de Cristal">
+          <div class="gallery-info">
+            <span class="gallery-tag">Conceito 02</span>
+            <h3 class="gallery-name">Refúgio Ametista</h3>
+            <p class="gallery-desc">Um quarto art déco encravado dentro de uma caverna natural de cristais gigantes.</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item">
+          <img class="gallery-image" src="assets/gallery_3.png" alt="Cozinha Cósmica">
+          <div class="gallery-info">
+            <span class="gallery-tag">Conceito 03</span>
+            <h3 class="gallery-name">Cozinha Estelar</h3>
+            <p class="gallery-desc">Mobiliário minimalista fundido a um portal para o cosmos profundo e águas calmas.</p>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="gallery-item">
+          <img class="gallery-image" src="assets/gallery_4.png" alt="Corredor de Espelhos">
+          <div class="gallery-info">
+            <span class="gallery-tag">Conceito 04</span>
+            <h3 class="gallery-name">Labirinto Refletido</h3>
+            <p class="gallery-desc">Arcos de concreto cujos espelhos revelam florestas tropicais em vez de reflexos vazios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kaleidoscope Section -->
+    <section id="kaleidoscope">
+      <span class="section-subtitle">SALA DE JOGOS VISUAL</span>
+      <h2 class="section-title" style="margin-bottom: 3rem;">O Caleidoscópio Mental</h2>
+      
+      <div class="k-container glass-panel">
+        <!-- The interactive Canvas -->
+        <div class="k-canvas-wrapper">
+          <div class="k-glass-instructions">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Mova o mouse sobre a tela para distorcer
+          </div>
+          <canvas id="k-canvas"></canvas>
+        </div>
+
+        <!-- The controls -->
+        <div class="k-controls">
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.5rem;">Ajustar Espaço</h3>
+          
+          <div class="control-group">
+            <div class="control-label">Filtros / Slices <span class="val" id="slice-val">8</span></div>
+            <input type="range" id="slices" min="4" max="24" step="2" value="8">
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">Distorção / Zoom <span class="val" id="zoom-val">1.0</span></div>
+            <input type="range" id="zoom" min="0.5" max="3.0" step="0.1" value="1.0">
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">Rotação Base <span class="val" id="rotation-val">0</span></div>
+            <input type="range" id="rotation" min="0" max="360" step="1" value="0">
+          </div>
+
+          <div class="control-group" style="margin-top: 1rem;">
+            <div class="control-label">Selecionar Imagem</div>
+            <div class="k-image-selector">
+              <div class="k-thumb active" style="background-image: url('assets/gallery_1.png');" data-index="0"></div>
+              <div class="k-thumb" style="background-image: url('assets/gallery_2.png');" data-index="1"></div>
+              <div class="k-thumb" style="background-image: url('assets/gallery_3.png');" data-index="2"></div>
+              <div class="k-thumb" style="background-image: url('assets/gallery_4.png');" data-index="3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <span class="section-subtitle">CONEXÕES</span>
+      <h2 class="section-title">Despertar no Mundo Físico</h2>
+      <p style="color: var(--text-secondary); max-width: 500px; margin-bottom: 2rem;">Entre em contato para colaborar em projetos residenciais, comerciais ou cenográficos fora do comum.</p>
+      
+      <div class="contact-container glass-panel">
+        <div class="contact-links">
+          <a href="mailto:marisajasper@exemplo.com" class="contact-link-item">
+            <i class="fa-solid fa-envelope"></i> marisajasper@gmail.com
+          </a>
+          <a href="https://instagram.com" target="_blank" class="contact-link-item">
+            <i class="fa-brands fa-instagram"></i> @marisajasper.design
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="contact-link-item">
+            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Marisa Jasper &copy; 2026. Design de Interiores Surrealista. Feito com amor e insanidade.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
